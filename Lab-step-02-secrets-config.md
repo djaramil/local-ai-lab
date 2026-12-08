@@ -11,6 +11,22 @@ hard-coded in source.
   Accounts → your team → "Team ID". Needed later for device builds;
   put it in now while you're here.
 
+## Getting the TMDB token
+
+themoviedb.org → Settings → API → Developer → request an API key. The
+registration form asks about your "application" — it doesn't validate
+anything, so these values are fine:
+
+| Field | What to put |
+|---|---|
+| Application Name | `LocalAI Movies` (anything) |
+| Application URL | `https://github.com/djaramil/local-ai-lab` (or your own repo) |
+| Type of Use | Mobile Application |
+| Application Summary | *"iOS class project for COP 4655 / COT 5930 (Mobile App Projects) at Florida Atlantic University. The app displays trending movies and user reviews from TMDB and summarizes reviews on-device with a local language model. Educational, non-commercial use."* |
+
+You want the **API Read Access Token** — the long `eyJ…` string (v4
+auth), *not* the shorter v3 API key.
+
 ## Prompt
 
 ```text
